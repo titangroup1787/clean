@@ -1,8 +1,268 @@
-<!doctype html><meta charset="utf-8"><title>깨끗한연구소</title><meta name="robots" content="noindex">
-<body style="font-family:sans-serif;padding:40px;line-height:2.2">
-<h3>깨끗한연구소 랜딩</h3>
-<ul>
-<li><a href="leak.html">누수유도판 (고객 유치)</a></li>
-<li><a href="edu.html">하수구 교육생 모집</a></li>
-<li><a href="ice.html">제빙기 교육생 모집</a></li>
-</ul></body>
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>배관기술교육센터 교육생 모집 · (주)깨끗한연구소</title>
+<meta name="description" content="하수구 막힘·제빙기 세척·누수유도판 시공까지, 가게 없어도 평생 가는 배관 기술. 평일반·주말반, 안 되면 될 때까지 재교육 무료, 수료 후 본사 일감 지원.">
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Black+Han+Sans&family=Noto+Sans+KR:wght@500;700;900&display=swap" rel="stylesheet">
+<style>
+:root{--y:#ffdd00;--k:#0a0a0a;--sub:rgba(255,255,255,.78);--blue:#1f6bff}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:104px}
+body{font-family:'Noto Sans KR',sans-serif;background:var(--k);color:#fff;word-break:keep-all;-webkit-font-smoothing:antialiased;line-height:1.6}
+img,video{display:block;width:100%}
+a{color:inherit}
+.d{font-family:'Black Han Sans',sans-serif;font-weight:400;line-height:1.15;letter-spacing:-.01em;text-shadow:0 2px 12px rgba(0,0,0,.45)}
+.mk{background:var(--y);color:#000;padding:0 .14em;text-shadow:none}
+.yl{color:var(--y)}
+.wrap{max-width:620px;margin:0 auto}
+
+/* 상단 바 + 섹션 탭 */
+.top{position:sticky;top:0;z-index:50;background:#000}
+.bar{display:flex;align-items:center;justify-content:space-between;padding:10px 16px}
+.bar .lg{display:flex;align-items:center;gap:6px}
+.bar .lg img{height:26px;width:auto}
+.bar .lg img.m{height:34px}
+.bar a.call{font-family:'Black Han Sans';font-size:15px;text-decoration:none;background:var(--y);color:#000;padding:8px 14px}
+.tabs{display:flex;overflow-x:auto;scrollbar-width:none;border-top:1px solid #222}
+.tabs::-webkit-scrollbar{display:none}
+.tabs a{flex:1 0 auto;text-align:center;padding:11px 14px;font-weight:700;font-size:14.5px;text-decoration:none;color:#bbb;white-space:nowrap}
+.tabs a.on{color:var(--y);box-shadow:inset 0 -3px 0 var(--y)}
+
+/* 풀폭 사진 위 글씨 */
+.full{position:relative;min-height:88svh;display:flex;align-items:flex-end;overflow:hidden}
+.full>img{position:absolute;inset:0;height:100%;object-fit:cover}
+.full::after{content:'';position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.15) 0%,rgba(0,0,0,.25) 40%,rgba(0,0,0,.88) 78%,#0a0a0a 100%)}
+.full.topfade::after{background:linear-gradient(180deg,rgba(0,0,0,.9) 0%,rgba(0,0,0,.55) 38%,rgba(0,0,0,.15) 60%,rgba(0,0,0,.85) 92%,#0a0a0a 100%)}
+.full .txt{position:relative;z-index:2;padding:0 22px 44px;width:100%;max-width:620px;margin:0 auto}
+.full.topfade{align-items:flex-start}
+.full.topfade .txt{padding-top:44px}
+.kick{display:inline-block;font-weight:900;font-size:14px;color:var(--y);margin-bottom:12px;letter-spacing:.02em}
+.full h1{font-size:54px}
+.full h2{font-size:44px}
+.full p.s{color:var(--sub);font-size:17px;margin-top:14px;font-weight:500}
+.btns{display:flex;gap:10px;margin-top:24px}
+.btn{flex:1;text-align:center;text-decoration:none;font-family:'Black Han Sans';font-size:18px;padding:16px 10px}
+.btn.y{background:var(--y);color:#000}
+.btn.w{background:transparent;color:#fff;border:2px solid #fff}
+
+/* 섹션 머리 */
+.sec{padding:64px 22px 24px}
+.sec h2{font-size:38px}
+.sec p.s{color:var(--sub);font-size:16px;margin-top:12px}
+.num{font-family:'Black Han Sans';color:var(--y);font-size:15px;display:block;margin-bottom:8px;letter-spacing:.05em}
+
+/* 가로 갤러리 */
+.track{display:flex;gap:10px;overflow-x:auto;scroll-snap-type:x mandatory;padding:8px 22px 6px;scrollbar-width:none}
+.track::-webkit-scrollbar{display:none}
+.track figure{flex:0 0 78%;scroll-snap-align:start;position:relative}
+.track img{aspect-ratio:4/5;object-fit:cover}
+.track figcaption{position:absolute;left:0;right:0;bottom:0;padding:40px 14px 14px;background:linear-gradient(180deg,transparent,rgba(0,0,0,.85));font-family:'Black Han Sans';font-size:22px}
+.hint{color:#777;font-size:12px;padding:6px 22px 0}
+
+/* 비교표 (줄 구분만) */
+.rows{padding:10px 22px 0}
+.row{display:flex;align-items:baseline;justify-content:space-between;gap:12px;padding:18px 0;border-bottom:1px solid #2a2a2a}
+.row span{color:#aaa;font-size:15px}
+.row b{font-family:'Black Han Sans';font-weight:400;font-size:30px}
+.row b.old{color:#666;text-decoration:line-through;text-decoration-thickness:2px}
+.row.big b{color:var(--y);font-size:42px}
+.note{color:#666;font-size:12px;padding:12px 22px 0}
+
+/* 전후 */
+.ba{display:grid;grid-template-columns:1fr 1fr;gap:3px;position:relative}
+.ba figure{position:relative}
+.ba img{aspect-ratio:3/4;object-fit:cover}
+.ba .tag{position:absolute;left:10px;top:10px;font-family:'Black Han Sans';font-size:17px;padding:5px 10px;background:#e02828}
+.ba .tag.a{background:var(--blue)}
+
+/* 혜택 리스트 (사진 위) */
+.list{margin-top:22px}
+.list li{list-style:none;display:flex;gap:12px;align-items:baseline;padding:13px 0;border-bottom:1px solid rgba(255,255,255,.18);font-size:19px;font-weight:700}
+.list li i{font-style:normal;font-family:'Black Han Sans';color:var(--y);font-size:20px;min-width:30px}
+.list li small{display:block;color:var(--sub);font-weight:500;font-size:14px}
+
+/* 영상 */
+.vid{padding:0 22px}
+.vid video{max-width:380px;margin:0 auto;aspect-ratio:9/16;background:#000}
+
+/* 과정 */
+.flow{padding:10px 22px 0}
+.flow div{display:flex;gap:16px;padding:16px 0;border-bottom:1px solid #2a2a2a}
+.flow i{font-style:normal;font-family:'Black Han Sans';color:var(--y);font-size:26px;min-width:40px}
+.flow b{font-size:18px}.flow p{color:#999;font-size:14px}
+
+/* 상담 */
+.cta{position:relative;margin-top:64px}
+.tel{display:block;white-space:nowrap;font-family:'Black Han Sans';font-size:40px;color:var(--y);text-decoration:none;margin-top:16px}
+.kk{display:inline-block;margin-top:16px;background:#fee500;color:#191600;font-family:'Black Han Sans';font-size:19px;text-decoration:none;padding:15px 30px}
+.form{padding:50px 22px 60px;background:#111}
+.form h3{font-family:'Black Han Sans';font-weight:400;font-size:30px}
+.form .ds{color:#999;font-size:14px;margin:6px 0 20px}
+.form input,.form select{width:100%;background:#1c1c1c;border:1.5px solid #333;color:#fff;padding:15px 14px;font-size:16px;font-family:inherit;margin-bottom:10px}
+.form input:focus,.form select:focus{outline:none;border-color:var(--y)}
+.form button{width:100%;margin-top:8px;background:var(--y);color:#000;border:0;padding:17px;font-family:'Black Han Sans';font-size:20px;cursor:pointer}
+.ok{display:none;color:var(--y);font-weight:700;margin-top:12px}
+footer{color:#666;font-size:12px;padding:28px 22px 90px;line-height:1.9;border-top:1px solid #1f1f1f}
+footer b{color:#ccc}
+.float{position:fixed;left:0;right:0;bottom:0;z-index:60;display:flex}
+.float a{flex:1;text-align:center;font-family:'Black Han Sans';font-size:18px;padding:15px;text-decoration:none}
+.float .c1{background:var(--y);color:#000}.float .c2{background:#fee500;color:#191600;border-left:1px solid rgba(0,0,0,.15)}
+@media(max-width:380px){.full h1{font-size:44px}.full h2{font-size:37px}.sec h2{font-size:32px}.tel{font-size:34px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<div class="top">
+  <div class="bar"><span class="lg"><img class="m" src="img/mascot.png" alt=""><img src="img/logo_w.png" alt="배관기술교육센터"></span><a class="call" href="tel:010-4426-4972">전화 상담</a></div>
+  <nav class="tabs" id="tabs">
+    <a href="#drain">하수구 막힘</a><a href="#ice">제빙기 세척</a><a href="#leak">누수유도판</a><a href="#benefit">교육 혜택</a><a href="#apply">상담 신청</a>
+  </nav>
+</div>
+
+<!-- HERO -->
+<header class="full" id="home">
+  <img src="img/edu_9.jpg" alt="배관관리사 기술자들" style="object-position:50% 20%">
+  <div class="txt">
+    <span class="kick">배관기술교육센터 · 교육생 모집</span>
+    <h1 class="d">가게 없어도<br>평생 가는 <span class="mk">기술</span></h1>
+    <p class="s">하수구 막힘 · 제빙기 세척 · 누수유도판 시공<br>현장 기술을 한 번에 배웁니다. 평일반 · 주말반</p>
+    <div class="btns"><a class="btn y" href="#apply">무료 상담 신청</a><a class="btn w" href="tel:010-4426-4972">전화하기</a></div>
+  </div>
+</header>
+
+<!-- 01 하수구 -->
+<section id="drain">
+  <div class="sec wrap"><span class="num">01 · 하수구 막힘</span><h2 class="d">하수구는<br><span class="yl">365일</span> 막힙니다</h2><p class="s">계절도 경기도 타지 않아요. 막힘 하나 뚫으면 바로 일이 되는 기술입니다.</p></div>
+  <div class="track">
+    <figure><img src="img/edu_2.jpg" alt=""><figcaption>배관 내시경</figcaption></figure>
+    <figure><img src="img/edu_3.jpg" alt=""><figcaption>고압 세척</figcaption></figure>
+    <figure><img src="img/edu_4.jpg" alt=""><figcaption>배관 작업</figcaption></figure>
+    <figure><img src="img/edu_0.jpg" alt=""><figcaption>변기 막힘 실습</figcaption></figure>
+    <figure><img src="img/edu_5.jpg" alt=""><figcaption>소수정예 실습</figcaption></figure>
+  </div>
+  <p class="hint">← 옆으로 넘겨 보세요</p>
+  <div class="wrap">
+    <div class="sec" style="padding-bottom:6px"><h2 class="d" style="font-size:32px">가게부터 차리면<br><span class="yl">빚부터</span> 생깁니다</h2></div>
+    <div class="rows">
+      <div class="row"><span>점포 보증금</span><b class="old">수천만원~</b></div>
+      <div class="row"><span>인테리어 · 권리금</span><b class="old">수백만원~</b></div>
+      <div class="row big"><span>무점포 기술 창업</span><b>월세 0원</b></div>
+    </div>
+    <p class="note">* 점포 창업 비용은 일반적인 사례이며 지역·업종에 따라 다릅니다.</p>
+  </div>
+</section>
+
+<!-- 02 제빙기 -->
+<section id="ice" style="margin-top:64px">
+  <div class="full topfade">
+    <img src="img/ice_1.jpg" alt="세척하지 않은 제빙기 내부">
+    <div class="txt">
+      <span class="num">02 · 제빙기 세척</span>
+      <h2 class="d">전국 카페<br><span class="yl">9만 3천 곳</span></h2>
+      <p class="s" style="font-size:20px;color:#fff;font-weight:700">알고 계셨어요?</p>
+      <h2 class="d" style="font-size:38px;margin-top:6px">식약처 기준 <span class="mk">월 1회 세척</span></h2>
+    </div>
+  </div>
+  <div class="sec wrap" style="padding-top:28px"><p class="s" style="margin-top:0">카페·식당 얼음은 전부 제빙기에서 나와요. 정기적으로 분해 세척해야 하는 장비라, 한 번 맡긴 매장은 꾸준한 관리 일감이 됩니다.</p></div>
+  <div class="track">
+    <figure><img src="img/ice_0.jpg" alt=""><figcaption>제빙기 분해</figcaption></figure>
+    <figure><img src="img/ice_9.jpg" alt=""><figcaption>부품 분리</figcaption></figure>
+    <figure><img src="img/ice_6.jpg" alt=""><figcaption>노즐 세척</figcaption></figure>
+    <figure><img src="img/ice_8.jpg" alt=""><figcaption>증발기 점검</figcaption></figure>
+  </div>
+  <p class="note">* 전국 커피전문점 수: 국세청 통계(2026년 9월 기준 9만 3,466개). 세척 주기: 식약처 「제빙기 위생관리 안내서」.</p>
+</section>
+
+<!-- 03 누수유도판 -->
+<section id="leak" style="margin-top:64px">
+  <div class="sec wrap" style="padding-top:0"><span class="num">03 · 누수유도판</span><h2 class="d">입이 떡 벌어지는<br>방수 공사비</h2><p class="s">지하주차장 천장 누수, 요즘은 이걸로 해결합니다.</p></div>
+  <div class="ba">
+    <figure><img src="img/leak_2.jpg" alt="누수 전"><span class="tag">BEFORE</span></figure>
+    <figure><img src="img/leak_0.jpg" alt="유도판 설치 후"><span class="tag a">AFTER</span></figure>
+  </div>
+  <div class="sec wrap" style="padding-top:26px"><h2 class="d" style="font-size:34px">스텐 유도판 <span class="mk">하나로</span></h2><p class="s">새는 물을 받아 배수로로 흘려보내는 시공 기술. 측정부터 제작·설치까지 배웁니다.</p></div>
+  <div class="track">
+    <figure><img src="img/leak_3.jpg" alt=""><figcaption>천장 설치</figcaption></figure>
+    <figure><img src="img/leak_6.jpg" alt=""><figcaption>배관 하부 시공</figcaption></figure>
+    <figure><img src="img/leak_8.jpg" alt=""><figcaption>주차장 시공</figcaption></figure>
+  </div>
+</section>
+
+<!-- 혜택 -->
+<section id="benefit" style="margin-top:64px">
+  <div class="full">
+    <img src="img/edu_7.jpg" alt="실제 교육 현장">
+    <div class="txt">
+      <span class="kick">교육 혜택</span>
+      <h2 class="d">이 모든 기술,<br><span class="mk">전부 다</span> 전수합니다</h2>
+      <ul class="list">
+        <li><i>01</i><div>안 되면 될 때까지, 추가 비용 0원<small>마지막 날 테스트, 부족하면 재교육 무료</small></div></li>
+        <li><i>02</i><div>수료 후 본사 일감 지원<small>월회비·연회비 없는 평생 멤버십, 브랜드·마케팅 지원</small></div></li>
+        <li><i>03</i><div>평일반 · 주말반 선택<small>기수별 소수정예 실습</small></div></li>
+        <li><i>04</i><div>전국 700여 명이 함께<small>(주)깨끗한연구소 배관관리사 네트워크</small></div></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- 영상 -->
+<section style="margin-top:40px">
+  <div class="sec wrap" style="padding-top:20px"><h2 class="d" style="font-size:32px">30초 영상으로 보기</h2></div>
+  <div class="vid"><video src="img/short.mp4" poster="img/short.jpg" controls playsinline preload="none"></video></div>
+</section>
+
+<!-- 과정 -->
+<section class="wrap" style="margin-top:40px">
+  <div class="sec" style="padding-bottom:6px"><h2 class="d" style="font-size:32px">신청부터 수료까지</h2></div>
+  <div class="flow">
+    <div><i>01</i><span><b>무료 상담</b><p>과정 · 일정 · 비용 안내</p></span></div>
+    <div><i>02</i><span><b>등록 · 반 선택</b><p>평일반 · 주말반</p></span></div>
+    <div><i>03</i><span><b>실습 교육</b><p>손에 익을 때까지 소수정예로</p></span></div>
+    <div><i>04</i><span><b>수료 · 평생 멤버십</b><p>본사 일감 · 마케팅 지원</p></span></div>
+  </div>
+</section>
+
+<!-- 상담 -->
+<section id="apply">
+  <div class="full cta" style="min-height:70svh">
+    <img src="img/edu_8.jpg" alt="">
+    <div class="txt">
+      <h2 class="d">기술 하나로<br><span class="yl">새로 시작</span>하세요</h2>
+      <p class="s">카톡이나 전화로 편하게 물어보세요. 교육 일정·비용을 안내해 드려요.</p>
+      <a class="tel" href="tel:010-4426-4972">☎ 010-4426-4972</a>
+      <a class="kk" href="https://open.kakao.com/o/s4B8gx2i">카톡으로 상담받기</a>
+    </div>
+  </div>
+  <div class="form"><div class="wrap">
+    <h3>무료 교육 상담 신청</h3>
+    <p class="ds">남겨 주시면 카톡 상담방으로 바로 연결해 드려요.</p>
+    <form id="f">
+      <input name="n" placeholder="이름" required>
+      <input name="p" placeholder="연락처 (숫자만)" inputmode="numeric" required>
+      <select name="c"><option value="">관심 과정 선택</option><option>하수구 막힘</option><option>제빙기 세척</option><option>누수유도판</option><option>전체 과정</option></select>
+      <button type="submit">무료 상담 신청</button>
+      <p class="ok" id="ok">접수되었습니다 — 카톡 상담방으로 연결해 드릴게요.</p>
+    </form>
+  </div></div>
+</section>
+
+<footer><b>(주)깨끗한연구소</b> · 배관기술교육센터<br>대표 강대호 · 사업자등록번호 338-81-01145<br>경기 부천시 원미구 · 상담 010-4426-4972<br><a href="privacy.html">개인정보처리방침</a><br>교육 일정·비용은 상담 때 안내하며, 수익을 보장하지 않습니다.</footer>
+
+<div class="float"><a class="c1" href="tel:010-4426-4972">전화 상담</a><a class="c2" href="https://open.kakao.com/o/s4B8gx2i">카톡 상담</a></div>
+
+<script>
+var OPEN='https://open.kakao.com/o/s4B8gx2i';
+document.getElementById('f').addEventListener('submit',function(e){e.preventDefault();document.getElementById('ok').style.display='block';setTimeout(function(){location.href=OPEN;},800);});
+var tabs=[].slice.call(document.querySelectorAll('#tabs a'));
+var secs=tabs.map(function(a){return document.querySelector(a.getAttribute('href'));});
+function onScroll(){var y=window.scrollY+130,cur=-1;secs.forEach(function(s,i){if(s&&s.offsetTop<=y)cur=i;});tabs.forEach(function(a,i){a.classList.toggle('on',i===cur);});}
+window.addEventListener('scroll',onScroll,{passive:true});onScroll();
+</script>
+</body>
+</html>
