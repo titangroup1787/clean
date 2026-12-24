@@ -59,7 +59,7 @@ a{color:inherit}
 /* 가로 갤러리 */
 .track{display:flex;gap:10px;overflow-x:auto;scroll-snap-type:x mandatory;padding:8px 22px 6px;scrollbar-width:none}
 .track::-webkit-scrollbar{display:none}
-.track figure{flex:0 0 78%;scroll-snap-align:start;position:relative}
+.track figure{flex:0 0 78%;max-width:420px;scroll-snap-align:start;position:relative}
 .track img{aspect-ratio:4/5;object-fit:cover}
 .track figcaption{position:absolute;left:0;right:0;bottom:0;padding:40px 14px 14px;background:linear-gradient(180deg,transparent,rgba(0,0,0,.85));font-family:'Black Han Sans';font-size:22px}
 .hint{color:#777;font-size:12px;padding:6px 22px 0}
@@ -74,7 +74,8 @@ a{color:inherit}
 .note{color:#666;font-size:12px;padding:12px 22px 0}
 
 /* 전후 */
-.ba{display:grid;grid-template-columns:1fr 1fr;gap:3px;position:relative}
+.ba{display:grid;grid-template-columns:1fr 1fr;gap:3px;position:relative;max-width:760px;margin:0 auto}
+.vid,.track{max-width:none}@media(min-width:900px){.track{justify-content:center}}
 .ba figure{position:relative}
 .ba img{aspect-ratio:3/4;object-fit:cover}
 .ba .tag{position:absolute;left:10px;top:10px;font-family:'Black Han Sans';font-size:17px;padding:5px 10px;background:#e02828}
