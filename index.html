@@ -30,18 +30,18 @@ a{color:inherit}
 .bar a.call{font-family:'Black Han Sans';font-size:15px;text-decoration:none;background:var(--y);color:#000;padding:8px 14px}
 .tabs{display:flex;overflow-x:auto;scrollbar-width:none;border-top:1px solid #222}
 .tabs::-webkit-scrollbar{display:none}
-.tabs a{flex:1 0 auto;text-align:center;padding:11px 14px;font-weight:700;font-size:14.5px;text-decoration:none;color:#bbb;white-space:nowrap}
+.tabs a{flex:1 0 auto;text-align:center;padding:13px 14px;font-family:'Black Han Sans';font-size:18px;text-decoration:none;color:#bbb;white-space:nowrap}
 .tabs a.on{color:var(--y);box-shadow:inset 0 -3px 0 var(--y)}
 
 /* 풀폭 사진 위 글씨 */
 .full{position:relative;min-height:88svh;display:flex;align-items:flex-end;overflow:hidden}
 .full>img{position:absolute;inset:0;height:100%;object-fit:cover}
-.full::after{content:'';position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.15) 0%,rgba(0,0,0,.25) 40%,rgba(0,0,0,.88) 78%,#0a0a0a 100%)}
+.full::after{content:'';position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,0) 0%,rgba(0,0,0,.05) 35%,rgba(0,0,0,.8) 75%,#0a0a0a 100%)}
 .full.topfade::after{background:linear-gradient(180deg,rgba(0,0,0,.9) 0%,rgba(0,0,0,.55) 38%,rgba(0,0,0,.15) 60%,rgba(0,0,0,.85) 92%,#0a0a0a 100%)}
 .full .txt{position:relative;z-index:2;padding:0 22px 44px;width:100%;max-width:620px;margin:0 auto}
 .full.topfade{align-items:flex-start}
 .full.topfade .txt{padding-top:44px}
-.kick{display:inline-block;font-weight:900;font-size:14px;color:var(--y);margin-bottom:12px;letter-spacing:.02em}
+.kick{display:inline-block;font-family:'Black Han Sans';font-size:24px;color:var(--y);margin-bottom:12px;letter-spacing:.01em}
 .full h1{font-size:54px}
 .full h2{font-size:44px}
 .full p.s{color:var(--sub);font-size:17px;margin-top:14px;font-weight:500}
@@ -54,7 +54,7 @@ a{color:inherit}
 .sec{padding:64px 22px 24px}
 .sec h2{font-size:38px}
 .sec p.s{color:var(--sub);font-size:16px;margin-top:12px}
-.num{font-family:'Black Han Sans';color:var(--y);font-size:15px;display:block;margin-bottom:8px;letter-spacing:.05em}
+.num{font-family:'Black Han Sans';color:var(--y);font-size:26px;display:inline-block;margin-bottom:14px;letter-spacing:.01em;border-bottom:3px solid var(--y);padding-bottom:4px}
 
 /* 가로 갤러리 */
 .track{display:flex;gap:10px;overflow-x:auto;scroll-snap-type:x mandatory;padding:8px 22px 6px;scrollbar-width:none}
@@ -113,6 +113,39 @@ footer b{color:#ccc}
 .float{position:fixed;left:0;right:0;bottom:0;z-index:60;display:flex}
 .float a{flex:1;text-align:center;font-family:'Black Han Sans';font-size:18px;padding:15px;text-decoration:none}
 .float .c1{background:var(--y);color:#000}.float .c2{background:#fee500;color:#191600;border-left:1px solid rgba(0,0,0,.15)}
+
+#home::after{background:linear-gradient(180deg,rgba(0,0,0,0) 0%,rgba(0,0,0,.1) 30%,rgba(0,0,0,.7) 52%,rgba(0,0,0,.9) 75%,#0a0a0a 100%)}
+/* 움직임 */
+.rv{opacity:0;transform:translateY(34px);transition:opacity .7s ease,transform .7s ease}
+.rv.in{opacity:1;transform:none}
+@keyframes kb{from{transform:scale(1.12)}to{transform:scale(1)}}
+#home>img{animation:kb 9s ease-out both}
+@keyframes mq{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+.mq{background:var(--y);color:#000;overflow:hidden;white-space:nowrap;padding:13px 0}
+.mq div{display:inline-block;animation:mq 22s linear infinite;font-family:'Black Han Sans';font-size:20px}
+.mq span{padding:0 18px}
+/* 숫자 */
+.stats{display:grid;grid-template-columns:1fr 1fr;border-top:1px solid #222}
+.stats div{padding:28px 20px;border-bottom:1px solid #222}
+.stats div:nth-child(odd){border-right:1px solid #222}
+.stats b{display:block;font-family:'Black Han Sans';font-weight:400;font-size:46px;color:var(--y);line-height:1.1}
+.stats b small{font-size:22px;color:#fff;margin-left:2px}
+.stats span{color:#bbb;font-size:14.5px}
+.award{display:flex;gap:14px;align-items:center;justify-content:center;padding:22px;border-bottom:1px solid #222;color:#ddd;font-weight:700;font-size:15px;flex-wrap:wrap}
+.award i{font-style:normal;color:var(--y);font-size:22px}
+/* 실습장 */
+.duo{display:grid;grid-template-columns:2fr 1fr;gap:3px}
+.duo img{height:100%;object-fit:cover;aspect-ratio:auto}
+.duo .r{display:grid;grid-template-rows:1fr 1fr;gap:3px}
+/* FAQ */
+.faq{padding:0 22px}
+.faq details{border-bottom:1px solid #2a2a2a}
+.faq summary{list-style:none;cursor:pointer;padding:20px 30px 20px 0;font-weight:700;font-size:17px;position:relative}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:'+';position:absolute;right:2px;top:14px;font-family:'Black Han Sans';font-size:28px;color:var(--y);transition:transform .25s}
+.faq details[open] summary::after{transform:rotate(45deg)}
+.faq details p{color:#bbb;font-size:15px;padding:0 0 20px}
+.faq b.q{color:var(--y);margin-right:8px;font-family:'Black Han Sans';font-weight:400}
 @media(max-width:380px){.full h1{font-size:44px}.full h2{font-size:37px}.sec h2{font-size:32px}.tel{font-size:34px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
@@ -136,10 +169,20 @@ footer b{color:#ccc}
     <div class="btns"><a class="btn y" href="#apply">무료 상담 신청</a><a class="btn w" href="tel:010-4426-4972">전화하기</a></div>
   </div>
 </header>
+<div class="mq" aria-hidden="true"><div><span>하수구 막힘</span>·<span>변기 막힘</span>·<span>배관 내시경</span>·<span>고압 세척</span>·<span>제빙기 세척</span>·<span>누수유도판 시공</span>·<span>하수구 막힘</span>·<span>변기 막힘</span>·<span>배관 내시경</span>·<span>고압 세척</span>·<span>제빙기 세척</span>·<span>누수유도판 시공</span>·</div></div>
+<section class="wrap">
+  <div class="stats rv">
+    <div><b><em style="font-style:normal" class="cnt" data-to="700">0</em><small>여 명</small></b><span>전국에서 함께하는 배관관리사</span></div>
+    <div><b><em style="font-style:normal" class="cnt" data-to="365">0</em><small>일</small></b><span>계절·경기 안 타는 막힘 수요</span></div>
+    <div><b><em style="font-style:normal" class="cnt" data-to="0">0</em><small>원</small></b><span>안 되면 될 때까지 재교육 비용</span></div>
+    <div><b><em style="font-style:normal" class="cnt" data-to="0">0</em><small>원</small></b><span>수료 후 멤버십 월회비</span></div>
+  </div>
+  <div class="award rv"><span><i>★</i> 2026 소비자감동대상</span><span><i>★</i> 라디오·영화관 광고 브랜드</span></div>
+</section>
 
 <!-- 01 하수구 -->
 <section id="drain">
-  <div class="sec wrap"><span class="num">01 · 하수구 막힘</span><h2 class="d">하수구는<br><span class="yl">365일</span> 막힙니다</h2><p class="s">계절도 경기도 타지 않아요. 막힘 하나 뚫으면 바로 일이 되는 기술입니다.</p></div>
+  <div class="sec wrap rv"><span class="num">01 · 하수구 막힘</span><h2 class="d">하수구는<br><span class="yl">365일</span> 막힙니다</h2><p class="s">계절도 경기도 타지 않아요. 막힘 하나 뚫으면 바로 일이 되는 기술입니다.</p></div>
   <div class="track">
     <figure><img src="img/edu_2.jpg" alt=""><figcaption>배관 내시경</figcaption></figure>
     <figure><img src="img/edu_3.jpg" alt=""><figcaption>고압 세척</figcaption></figure>
@@ -150,7 +193,7 @@ footer b{color:#ccc}
   <p class="hint">← 옆으로 넘겨 보세요</p>
   <div class="wrap">
     <div class="sec" style="padding-bottom:6px"><h2 class="d" style="font-size:32px">가게부터 차리면<br><span class="yl">빚부터</span> 생깁니다</h2></div>
-    <div class="rows">
+    <div class="rows rv">
       <div class="row"><span>점포 보증금</span><b class="old">수천만원~</b></div>
       <div class="row"><span>인테리어 · 권리금</span><b class="old">수백만원~</b></div>
       <div class="row big"><span>무점포 기술 창업</span><b>월세 0원</b></div>
@@ -161,7 +204,7 @@ footer b{color:#ccc}
 
 <!-- 02 제빙기 -->
 <section id="ice" style="margin-top:64px">
-  <div class="full topfade">
+  <div class="full" style="min-height:80svh">
     <img src="img/ice_1.jpg" alt="세척하지 않은 제빙기 내부">
     <div class="txt">
       <span class="num">02 · 제빙기 세척</span>
@@ -182,8 +225,8 @@ footer b{color:#ccc}
 
 <!-- 03 누수유도판 -->
 <section id="leak" style="margin-top:64px">
-  <div class="sec wrap" style="padding-top:0"><span class="num">03 · 누수유도판</span><h2 class="d">입이 떡 벌어지는<br>방수 공사비</h2><p class="s">지하주차장 천장 누수, 요즘은 이걸로 해결합니다.</p></div>
-  <div class="ba">
+  <div class="sec wrap rv" style="padding-top:0"><span class="num">03 · 누수유도판</span><h2 class="d">입이 떡 벌어지는<br>방수 공사비</h2><p class="s">지하주차장 천장 누수, 요즘은 이걸로 해결합니다.</p></div>
+  <div class="ba rv">
     <figure><img src="img/leak_2.jpg" alt="누수 전"><span class="tag">BEFORE</span></figure>
     <figure><img src="img/leak_0.jpg" alt="유도판 설치 후"><span class="tag a">AFTER</span></figure>
   </div>
@@ -202,7 +245,7 @@ footer b{color:#ccc}
     <div class="txt">
       <span class="kick">교육 혜택</span>
       <h2 class="d">이 모든 기술,<br><span class="mk">전부 다</span> 전수합니다</h2>
-      <ul class="list">
+      <ul class="list rv">
         <li><i>01</i><div>안 되면 될 때까지, 추가 비용 0원<small>마지막 날 테스트, 부족하면 재교육 무료</small></div></li>
         <li><i>02</i><div>수료 후 본사 일감 지원<small>월회비·연회비 없는 평생 멤버십, 브랜드·마케팅 지원</small></div></li>
         <li><i>03</i><div>평일반 · 주말반 선택<small>기수별 소수정예 실습</small></div></li>
@@ -218,14 +261,32 @@ footer b{color:#ccc}
   <div class="vid"><video src="img/short.mp4" poster="img/short.jpg" controls playsinline preload="none"></video></div>
 </section>
 
+<!-- 실습장 -->
+<section style="margin-top:56px">
+  <div class="sec wrap rv" style="padding-top:0"><span class="num">교육센터</span><h2 class="d" style="font-size:34px">실제 현장 그대로 만든<br><span class="yl">실습장</span>에서 배웁니다</h2><p class="s">화장실·주방·배관 라인을 그대로 재현했어요. 기수별 소수정예로 직접 뚫고, 찾고, 고칩니다.</p></div>
+  <div class="duo rv"><img src="img/edu_6.jpg" alt="실습장 전경"><div class="r"><img src="img/edu_5.jpg" alt="실습 중"><img src="img/edu_1.jpg" alt="교육 장비"></div></div>
+</section>
+
 <!-- 과정 -->
 <section class="wrap" style="margin-top:40px">
   <div class="sec" style="padding-bottom:6px"><h2 class="d" style="font-size:32px">신청부터 수료까지</h2></div>
-  <div class="flow">
+  <div class="flow rv">
     <div><i>01</i><span><b>무료 상담</b><p>과정 · 일정 · 비용 안내</p></span></div>
     <div><i>02</i><span><b>등록 · 반 선택</b><p>평일반 · 주말반</p></span></div>
     <div><i>03</i><span><b>실습 교육</b><p>손에 익을 때까지 소수정예로</p></span></div>
     <div><i>04</i><span><b>수료 · 평생 멤버십</b><p>본사 일감 · 마케팅 지원</p></span></div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="wrap" style="margin-top:56px">
+  <div class="sec rv" style="padding-bottom:6px"><h2 class="d" style="font-size:32px">자주 묻는 질문</h2></div>
+  <div class="faq rv">
+    <details><summary><b class="q">Q</b>가게(점포)가 꼭 있어야 하나요?</summary><p>아니요. 차량과 장비로 현장에 나가는 무점포 방식이라 보증금·월세 없이 시작합니다.</p></details>
+    <details><summary><b class="q">Q</b>교육을 받아도 손에 안 익으면요?</summary><p>마지막 날 테스트로 실력을 확인하고, 부족하면 될 때까지 추가 비용 없이 재교육해 드려요.</p></details>
+    <details><summary><b class="q">Q</b>직장 다니면서도 배울 수 있나요?</summary><p>평일반과 주말반이 있어서 일정에 맞춰 고르시면 됩니다.</p></details>
+    <details><summary><b class="q">Q</b>수료하고 나면 일은 어떻게 구하나요?</summary><p>월회비·연회비 없는 평생 멤버십으로 본사 일감과 브랜드·마케팅을 지원합니다.</p></details>
+    <details><summary><b class="q">Q</b>교육비와 일정은요?</summary><p>기수와 과정에 따라 달라서 상담 때 정확히 안내해 드려요. 아래에서 무료 상담을 신청해 주세요.</p></details>
   </div>
 </section>
 
@@ -264,6 +325,9 @@ var tabs=[].slice.call(document.querySelectorAll('#tabs a'));
 var secs=tabs.map(function(a){return document.querySelector(a.getAttribute('href'));});
 function onScroll(){var y=window.scrollY+130,cur=-1;secs.forEach(function(s,i){if(s&&s.offsetTop<=y)cur=i;});tabs.forEach(function(a,i){a.classList.toggle('on',i===cur);});}
 window.addEventListener('scroll',onScroll,{passive:true});onScroll();
+
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');e.target.querySelectorAll('.cnt').forEach(function(c){var to=+c.dataset.to,t0=null;function st(ts){if(!t0)t0=ts;var p=Math.min(1,(ts-t0)/1300);c.textContent=Math.round(to*(1-Math.pow(1-p,3))).toLocaleString();if(p<1)requestAnimationFrame(st);}requestAnimationFrame(st);});io.unobserve(e.target);}});},{threshold:.18});
+document.querySelectorAll('.rv').forEach(function(el){io.observe(el);});
 </script>
 </body>
 </html>
